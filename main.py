@@ -1,20 +1,25 @@
 #!/usr/bin/env python3
-"""Write one deterministic entry line to /output/entry.txt."""
+"""Write the last-$100 entry line to /output/entry.txt."""
 
 from pathlib import Path
 
-ENTRY = (
-    "My last $100: $25 for a haircut and shave, $40 for a shirt, pants and "
-    "shoes that fit, $20 for bus fare across town, $15 for breakfast so my "
-    "hands stop shaking — not for a job, but for one supervised hour with "
-    "my daughter tomorrow, so she remembers me standing straight."
-)
+
+def build_entry() -> str:
+    parts = [
+        "Last $100: $70 to glue the split neck of my friend's guitar,",
+        "$15 for strings, $15 for a cab to him before tomorrow's",
+        "rehearsal for his daughter's wedding. I split it years ago,",
+        "hid it in my closet; I'll tell him after the first song so his",
+        "hands stay steady.",
+    ]
+    return " ".join(parts)
 
 
 def main() -> None:
+    entry = build_entry()
     output_path = Path("/output/entry.txt")
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(ENTRY + "\n", encoding="utf-8")
+    output_path.write_text(entry + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
