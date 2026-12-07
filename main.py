@@ -6,10 +6,10 @@ from pathlib import Path
 
 def build_entry() -> str:
     parts = [
-        "$60 deposit for a room with a lock, $15 for clean sheets, soap and a towel,",
-        "$10 bus fare, $15 for bread, milk and eggs",
-        "— tonight, after two years of sleeping where anyone could walk in,",
-        "I sleep behind a door only I can open, with the key in my pocket.",
+        "$44 for a used bed, $26 for food, $18 for laundry and soap,",
+        "$12 bus fare to fetch his red jacket",
+        "— not to pass tomorrow's home visit,",
+        "but so when the caseworker sees his jacket on the hook, my son won't have to ask if he can stay.",
     ]
     return " ".join(parts)
 
