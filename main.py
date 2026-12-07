@@ -6,11 +6,11 @@ from pathlib import Path
 
 def build_entry() -> str:
     parts = [
-        "Last $100: $70 to fix my friend's broken guitar neck, $15 for",
-        "strings, $15 for a cab to take it to him tonight — tomorrow",
-        "he plays his daughter's wedding. I broke his guitar's neck",
-        "long ago and hid the guitar in my closet; I'll tell him after",
-        "he plays, so his hands stay steady.",
+        "Last $100: $80 for a bike like my sister's, $12 for a lock",
+        "so it stays hers, $8 to get it home — tomorrow she starts",
+        "work across town. I sold hers and let her think it stolen;",
+        "I'll tell her before she rides, so her first ride starts",
+        "honest.",
     ]
     return " ".join(parts)
 
